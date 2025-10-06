@@ -8,11 +8,13 @@ import Loading from "./pages/Header";
 import Partners from "./pages/Partners";
 import Properties from "./pages/Properties";
 import Subscribe from "./pages/Subscribe";
+import WalletConnection from "./components/WalletConnection";
 
 function App() {
   return (
     <>
       <BrowserRouter>
+        <WalletConnection />
         <NavBar />
         <Loading />
         <Partners />
